@@ -1,0 +1,13 @@
+Question 1: Which OSI Layer does the ping command operate on?
+The ping command operattes on network layer
+The ping command is used to measure time taken to send and receive data from a hostname.
+For this task we used google.com and we ran the command 5 times.
+
+Question 2: Which OSI Layer does DNS operate on?
+DNS operates on application layer. 
+It converts hostname of domains into IP addresses.
+Here nitrkl.ac.in is converted into its IP address.
+
+Question 3: Open your .pcap file in Wireshark: What Protocol is shown for the ping
+request?
+ICMP (Internet Control Message Protocol) is shown in wireshark.

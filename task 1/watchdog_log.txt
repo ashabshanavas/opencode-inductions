@@ -1,0 +1,28 @@
+[*] Network Watchdog Initiated... [2026-02-01 15:49:14]
+======================================================================
+
+PING TEST - google.com
+Timestamp: 2026-02-01 15:49:18
+Status: SUCCESS
+----------------------------------------------------------------------
+
+Pinging google.com [142.251.43.142] with 32 bytes of data:
+Reply from 142.251.43.142: bytes=32 time=60ms TTL=112
+Reply from 142.251.43.142: bytes=32 time=62ms TTL=112
+Reply from 142.251.43.142: bytes=32 time=72ms TTL=112
+Reply from 142.251.43.142: bytes=32 time=60ms TTL=112
+Reply from 142.251.43.142: bytes=32 time=58ms TTL=112
+
+Ping statistics for 142.251.43.142:
+    Packets: Sent = 5, Received = 5, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 58ms, Maximum = 72ms, Average = 62ms
+
+======================================================================
+
+DNS RESOLUTION - nitrkl.ac.in
+Timestamp: 2026-02-01 15:49:18
+Resolved IP Address: 172.16.0.62
+======================================================================
+
+[*] Watchdog completed at 2026-02-01 15:49:18
