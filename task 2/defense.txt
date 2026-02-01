@@ -1,0 +1,18 @@
+Question 1: What packet does a server normally send in response to a SYN?
+
+When server gets TCP syn, it responds with syn-ack, it acknowledges the request and lets the client know that server has recieved the request and after that client sends ack request to server, and this will result in connection established and the packet gets removed from the server memory
+
+Question 2: Explain why a SYN Flood crashes a server (mention "Half-Open Connections")
+
+SYN flood attack creates half open connections, basically the client doesnt respond back to server with ack request, so the connection is not established
+On each syn request, the server recieves it and stores memory for the connection but since this is half open it stays in servers memory for some time and then gets deleted automatically
+The attacker sends packets in high volume so a genuine packet may not be fulfilled from server
+It also uses much of servers resources hence slowing down the server
+
+Question 3: Name one defense technique against SYN Floods
+
+Ratelimiting is a defence technique
+Its basically the set of requests a certain ip can  make to a request in a given period of time
+example 100reqs/60s
+This will reduce traffic from that ip alone but it can be bypassed by ip spoofing like done in the code, random ips.
+Another defense technique is SYN cookies, it stores some data as cookies in tcp three way handshake so not much of the servers resources are utilized, hence the server is not affected by the attack
